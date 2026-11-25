@@ -50,7 +50,8 @@ Each reviewer checks explicitly:
 **Sourcing limits.** Reviewers work from openly accessible sources. Where a page says a reading's academic
 literature was not located, or marks a holder `⚠ unverified`, that is allowed; flag it only if an openly
 accessible scholarly source exists, and name only sources actually opened (WebSearch and WebFetch may be used to
-check).
+check). When a finding needs a specific work that is not openly accessible, say so in the finding; in the fix
+stage, request that work in `human_todo/` as CLAUDE.md (Bookkeeping) specifies rather than leaving it unrecorded.
 
 **Severity.** **must** = a reader of some tradition would reasonably distrust the page, or a factual error.
 **should** = polish.

@@ -87,8 +87,11 @@ timeline, run the `tradition-review` skill on the touched files and apply its mu
 ## 5. Blocked on a source
 
 Exhaust workarounds first (other editions, archive.org, Google Books, other sources that suffice). If none works,
-drop a request in `human_todo/` (same filename convention) naming the exact document, what it is needed for, and
-the page it would support. Do what you can without it; the lead still ends as below, with the log noting the
+drop a request in `human_todo/` as CLAUDE.md (Bookkeeping) specifies: one file per work (add to an existing
+request for the same work rather than duplicating it), with the full citation, the pages or passages needed, where
+you saw it cited, what it would verify, and the pages it would support. Do the same for every holder you leave
+`⚠ unverified` because their own work could not be opened. If a lead names a file in `sources/`, the owner has
+pulled that work: use it as an opened source. Do what you can without it; the lead still ends as below, with the log noting the
 human request.
 
 ## 6. Finish

@@ -172,7 +172,8 @@ by name; a distinct reading gets its own section.
 
 - **Cite only what you opened** and confirmed says the thing. Never add a name, work, page number, URL or
   quotation from memory, and never pad a page with names. A proponent you saw cited in an opened source but whose
-  own work you could not open is named with that work, marked `⚠ unverified`, and footnoted to where you saw them.
+  own work you could not open is named with that work, marked `⚠ unverified`, and footnoted to where you saw them;
+  then request the work in `human_todo/` (see Bookkeeping).
 - **Openly accessible sources.** Work from sources anyone can open: the source databases, public-domain
   editions, archive.org, Google Books previews, open journals, official church documents. A reading you cannot
   source that way stays `⚠ unverified` or carries the "academic literature not located" note in its question
@@ -320,9 +321,17 @@ All three are git-ignored and live on disk only. Never mention them on a publish
   period or major witness), **ledger gap** (a must-fix finding from a tradition review), **ledger polish** (a
   bundle of should-fix findings), **dispute** (a documented disagreement that may need an interpretation page or
   a new reading), **correction**, and **new topic**. The `next` skill works the queue. See `todo/README.md`.
-- **`human_todo/`** is for sources an agent could not reach. First exhaust workarounds (other editions, web
-  copies, other sources that suffice). Only then drop a request there, same filename convention, naming the exact
-  document and where it is used; the owner fetches it and queues a fresh `todo/` lead.
+- **`human_todo/`** is the owner's pull list: specific works an agent knows exist but could not open. First
+  exhaust workarounds (other editions, archive.org, Google Books, open journal copies, other sources that suffice).
+  If none works, drop a request whenever a **specific work** is involved: a book, article, edition or chapter you
+  saw cited, a holder you marked `⚠ unverified` because their own work couldn't be opened, or a source a review
+  finding needed. **One file per work**, named `YYYY-MM-DD-HHMM-<author>-<short-title>.md`: first check whether a
+  request for that work already exists, and if so add your page and passages to it. Each request gives the full
+  citation (author, title, editor or translator, publisher or journal, year, volume and pages, and an ISBN, DOI or
+  catalogue link if you saw one), the exact pages or passages needed, where you saw it cited, what it would
+  verify or supply, and the ledger pages that would use it. The owner fetches it into the git-ignored `sources/`
+  folder and queues a `todo/` lead to use it. The bare "academic literature … was not located" note, with no
+  specific title in view, needs no request. Contributors without `human_todo/` name the work in their pull request.
 - **`log.md`** is the append-only history: `## YYYY-MM-DD — <what was done>`, then what changed, the files
   touched, and anything declined or left open.
 
