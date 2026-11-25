@@ -36,7 +36,7 @@ docs/                                  the published site (the only folder that 
   style.css, toc.js                    the one stylesheet and the one script
 templates/                             skeletons for the three page types
 scripts/ledger/lint.py                 the neutral-voice lint
-.claude/skills/                        agent skills (footnote-check, wiki-health-check, tradition-review, next)
+.claude/skills/                        agent skills (footnote-check, wiki-health-check, tradition-review, next, pull)
 .github/                               CI on pull requests, issue and PR templates, the deploy workflow
 CLAUDE.md  CONTRIBUTING.md  README.md  LICENSE
 people.md                              dates and slugs for figures not in the source databases
@@ -329,8 +329,11 @@ All three are git-ignored and live on disk only. Never mention them on a publish
   request for that work already exists, and if so add your page and passages to it. Each request gives the full
   citation (author, title, editor or translator, publisher or journal, year, volume and pages, and an ISBN, DOI or
   catalogue link if you saw one), the exact pages or passages needed, where you saw it cited, what it would
-  verify or supply, and the ledger pages that would use it. The owner fetches it into the git-ignored `sources/`
-  folder and queues a `todo/` lead to use it. The bare "academic literature … was not located" note, with no
+  verify or supply, and the ledger pages that would use it, with a `**Pages waiting:** N` line under the title (kept
+  current when you append). Check `human_todo/unavailable/` first: a work there could not be obtained, so leave the
+  page's marker and don't request it again. The owner works the list with the `pull` skill, which takes one
+  request from fetch to finished pages in a single session; downloaded works live in the git-ignored `sources/`
+  folder and are never committed or linked from a page. The bare "academic literature … was not located" note, with no
   specific title in view, needs no request. Contributors without `human_todo/` name the work in their pull request.
 - **`log.md`** is the append-only history: `## YYYY-MM-DD — <what was done>`, then what changed, the files
   touched, and anything declined or left open.
