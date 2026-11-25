@@ -8,11 +8,21 @@ description: Work the owner's pull list one request at a time. Pick the next hum
 finish: search card → owner fetches → you consume the work completely → request deleted. Nothing is handed on to
 `todo/`.
 
-`$ARGUMENTS` may name a request file (or a word from its title) to take that one instead of the default order.
+`$ARGUMENTS` (optional) changes what is picked:
+- **A topic slug** (or several, comma-separated), e.g. `/pull purgatory` or `/pull filioque,trinity`. It counts as a
+  topic when `docs/doctrines/<slug>.html` exists. Only requests that list at least one page under that topic
+  (`docs/doctrines/<slug>.html` or `docs/doctrines/<slug>/…`) are eligible, ranked by how many of **that topic's**
+  pages they unblock, then by total Pages waiting, then oldest first. When none are left for the topic, say so and
+  offer the general next card instead of picking one silently. Show the topic on the card: `PULL <k> of <n> for
+  <slug> · unblocks <m> <slug> page(s), <N> in all`.
+- **A request filename, or a distinctive word from a request's title** (an author's surname, say): take that
+  request.
+- If an argument could be both (a slug that is also a title word), treat it as a topic and say so.
 
 ## 1. Pick the request
 
-List `human_todo/*.md` (not `human_todo/unavailable/`). Take the one with the highest `**Pages waiting:** N`
+List `human_todo/*.md` (not `human_todo/unavailable/`), filtered and ranked as above when a topic was given.
+Otherwise take the one with the highest `**Pages waiting:** N`
 (count its distinct page paths if the line is missing); break ties by filename (oldest first). Requests carrying a
 `**Skipped:**` line go after all unskipped ones, oldest skip first. Read the whole request.
 
