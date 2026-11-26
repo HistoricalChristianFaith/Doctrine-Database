@@ -8,6 +8,10 @@ already loaded this session.
 
 ## 1. Pick the lead
 
+If `$ARGUMENTS` names a lead (a `todo/…md` path or filename, as the queue runner passes it), work that lead.
+If it is a word instead (a topic slug, or a type such as `open-sources` or `ledger-gap`), take the earliest lead
+whose filename contains it. Otherwise take the earliest lead:
+
 ```
 ls todo/*.md 2>/dev/null | grep -v '/README.md$' | sort | head -1
 ```
