@@ -64,6 +64,7 @@
     "flood-date": "The Dating of Noah's Flood",
     "biblical-chronology": "Reckoning the Age of the World",
     "halloween": "Halloween across time",
+    "christmas-date": "The date of Christmas",
     "balaam": "Balaam son of Beor",
     "melchizedek": "Melchizedek",
     "nimrod": "Nimrod",
