@@ -462,3 +462,6 @@ when uncertain.
 | The Assyrian Church of the East | assyrian-church-of-the-east | 1964 (christmas-date) | no (**christmas-date** witness — Gregorian calendar from Advent 1964. Detail page christmas-date/assyrian-church-of-the-east.html) | https://en.wikipedia.org/wiki/Assyrian_Church_of_the_East |
 | The Ukrainian Greek Catholic Church | ukrainian-greek-catholic-church | 2023 (christmas-date) | no (**christmas-date** witness — decree of 6 February 2023. Detail page christmas-date/ukrainian-greek-catholic-church.html) | https://en.wikipedia.org/wiki/Ukrainian_Greek_Catholic_Church |
 | The Orthodox Church of Ukraine | orthodox-church-of-ukraine | 2023 (christmas-date) | no (**christmas-date** witness — Local Council of 27 July 2023. Detail page christmas-date/orthodox-church-of-ukraine.html) | https://en.wikipedia.org/wiki/Orthodox_Church_of_Ukraine |
+| Thomas J. Talley | thomas-j-talley | 1986 (christmas-date) | no (**christmas-date** witness — *The Origins of the Liturgical Year*. Detail page christmas-date/thomas-j-talley.html) | — |
+| Steven Hijmans | steven-hijmans | 2009 (christmas-date) | no (**christmas-date** witness — *Sol*, ch. 9. Detail page christmas-date/steven-hijmans.html) | — |
+| Kurt M. Simmons | kurt-m-simmons | 2015 (christmas-date) | no (**christmas-date** witness — JETS 58. Detail page christmas-date/kurt-m-simmons.html) | — |
